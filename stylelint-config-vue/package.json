@@ -3,7 +3,7 @@
   "version": "2.0.0",
   "main": "index.mjs",
   "license": "MIT",
-  "repository": "https://github.com/Drenso/code-style-configs",
+  "repository": "https://github.com/drenso/code-style-configs",
   "dependencies": {
     "@drenso/stylelint-config": "^1.0.0",
     "stylelint-config-recommended-vue": "^2.0.0"
