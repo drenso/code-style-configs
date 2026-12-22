@@ -11,7 +11,13 @@ export default defineConfig(
     {
         files: ['**/*.ts', '**/*.mts'],
         ignores: ['node_modules', '.homeybuild'],
+        languageOptions: {
+            parserOptions: {
+                projectService: true,
+            },
+        },
         rules: {
+            '@typescript-eslint/no-floating-promises': 'error',
             '@typescript-eslint/explicit-function-return-type': 'error',
             '@typescript-eslint/explicit-member-accessibility': 'error',
             // Mark as warning to not block during dev work, and allow with description
